@@ -1,0 +1,851 @@
+{
+  "conversations": [
+    {
+      "id": "conv_001",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "messages": [
+        {
+          "id": "msg_001",
+          "type": "user",
+          "content": "Can you help me plan a budget for a 7-day trip to Japan?",
+          "timestamp": "2024-01-15T10:30:00Z"
+        },
+        {
+          "id": "msg_002",
+          "type": "bot",
+          "content": "I've analyzed typical costs for your Japan journey. The estimated budget comes to $2,400 for a memorable week-long experience.",
+          "timestamp": "2024-01-15T10:30:05Z",
+          "budgetData": {
+            "totalAmount": 2400,
+            "currency": "USD",
+            "duration": "7 days",
+            "destination": "Japan",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 1100,
+                "percentage": 46,
+                "color": "#6366f1",
+                "icon": "flight"
+              },
+              {
+                "category": "ACCOMMODATION",
+                "amount": 600,
+                "percentage": 25,
+                "color": "#7c3aed",
+                "icon": "hotel"
+              },
+              {
+                "category": "DINING",
+                "amount": 350,
+                "percentage": 15,
+                "color": "#a855f7",
+                "icon": "restaurant"
+              },
+              {
+                "category": "TRANSPORT",
+                "amount": 250,
+                "percentage": 10,
+                "color": "#c084fc",
+                "icon": "train"
+              },
+              {
+                "category": "EXPERIENCES",
+                "amount": 100,
+                "percentage": 4,
+                "color": "#e9d5ff",
+                "icon": "attractions"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Japan Adventure",
+              "weeklyAmount": 150,
+              "frequency": "WEEKLY",
+              "timeline": "16 weeks",
+              "targetAmount": 2400,
+              "accountType": "Finley Savings",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "EXPLORE DETAILS",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "BEGIN SAVING",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_002",
+      "timestamp": "2024-01-15T11:00:00Z",
+      "messages": [
+        {
+          "id": "msg_003",
+          "type": "user",
+          "content": "What would a weekend trip to New York cost me?",
+          "timestamp": "2024-01-15T11:00:00Z"
+        },
+        {
+          "id": "msg_004",
+          "type": "bot",
+          "content": "A weekend getaway to New York City typically runs around $800. Here's how your NYC weekend budget breaks down.",
+          "timestamp": "2024-01-15T11:00:03Z",
+          "budgetData": {
+            "totalAmount": 800,
+            "currency": "USD",
+            "duration": "3 days",
+            "destination": "New York City",
+            "breakdown": [
+              {
+                "category": "HOTELS",
+                "amount": 350,
+                "percentage": 44,
+                "color": "#6366f1",
+                "icon": "hotel"
+              },
+              {
+                "category": "FLIGHTS",
+                "amount": 200,
+                "percentage": 25,
+                "color": "#7c3aed",
+                "icon": "flight"
+              },
+              {
+                "category": "FOOD",
+                "amount": 150,
+                "percentage": 19,
+                "color": "#a855f7",
+                "icon": "restaurant"
+              },
+              {
+                "category": "TRANSPORT",
+                "amount": 50,
+                "percentage": 6,
+                "color": "#c084fc",
+                "icon": "subway"
+              },
+              {
+                "category": "ENTERTAINMENT",
+                "amount": 50,
+                "percentage": 6,
+                "color": "#e9d5ff",
+                "icon": "theater"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "NYC Weekend",
+              "weeklyAmount": 100,
+              "frequency": "WEEKLY",
+              "timeline": "8 weeks",
+              "targetAmount": 800,
+              "accountType": "Finley Express",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "VIEW OPTIONS",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "START SAVING",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_003",
+      "timestamp": "2024-01-15T11:30:00Z",
+      "messages": [
+        {
+          "id": "msg_005",
+          "type": "user",
+          "content": "I want to plan a 10-day European backpacking trip",
+          "timestamp": "2024-01-15T11:30:00Z"
+        },
+        {
+          "id": "msg_006",
+          "type": "bot",
+          "content": "Perfect timing for a European adventure! For 10 days backpacking across Europe, you'll need approximately $1,800 for a comfortable journey through multiple cities.",
+          "timestamp": "2024-01-15T11:30:04Z",
+          "budgetData": {
+            "totalAmount": 1800,
+            "currency": "USD",
+            "duration": "10 days",
+            "destination": "Europe (Multi-city)",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 600,
+                "percentage": 33,
+                "color": "#6366f1",
+                "icon": "flight"
+              },
+              {
+                "category": "HOSTELS",
+                "amount": 400,
+                "percentage": 22,
+                "color": "#7c3aed",
+                "icon": "hostel"
+              },
+              {
+                "category": "FOOD",
+                "amount": 300,
+                "percentage": 17,
+                "color": "#a855f7",
+                "icon": "restaurant"
+              },
+              {
+                "category": "TRAINS",
+                "amount": 350,
+                "percentage": 19,
+                "color": "#c084fc",
+                "icon": "train"
+              },
+              {
+                "category": "ACTIVITIES",
+                "amount": 150,
+                "percentage": 9,
+                "color": "#e9d5ff",
+                "icon": "backpack"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Euro Backpacking",
+              "weeklyAmount": 120,
+              "frequency": "WEEKLY",
+              "timeline": "15 weeks",
+              "targetAmount": 1800,
+              "accountType": "Finley Adventures",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "SEE ROUTES",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "CREATE PLAN",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_004",
+      "timestamp": "2024-01-15T12:00:00Z",
+      "messages": [
+        {
+          "id": "msg_007",
+          "type": "user",
+          "content": "How much should I budget for a 5-day trip to Thailand?",
+          "timestamp": "2024-01-15T12:00:00Z"
+        },
+        {
+          "id": "msg_008",
+          "type": "bot",
+          "content": "Thailand offers incredible value! For a 5-day Thai adventure, you're looking at around $1,200 for a comfortable experience with some luxuries included.",
+          "timestamp": "2024-01-15T12:00:03Z",
+          "budgetData": {
+            "totalAmount": 1200,
+            "currency": "USD",
+            "duration": "5 days",
+            "destination": "Thailand",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 650,
+                "percentage": 54,
+                "color": "#6366f1",
+                "icon": "flight"
+              },
+              {
+                "category": "HOTELS",
+                "amount": 250,
+                "percentage": 21,
+                "color": "#7c3aed",
+                "icon": "hotel"
+              },
+              {
+                "category": "FOOD",
+                "amount": 100,
+                "percentage": 8,
+                "color": "#a855f7",
+                "icon": "restaurant"
+              },
+              {
+                "category": "TRANSPORT",
+                "amount": 100,
+                "percentage": 8,
+                "color": "#c084fc",
+                "icon": "tuktuk"
+              },
+              {
+                "category": "ACTIVITIES",
+                "amount": 100,
+                "percentage": 9,
+                "color": "#e9d5ff",
+                "icon": "island"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Thailand Escape",
+              "weeklyAmount": 100,
+              "frequency": "WEEKLY",
+              "timeline": "12 weeks",
+              "targetAmount": 1200,
+              "accountType": "Finley Savings",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "EXPLORE THAILAND",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "START FUND",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_005",
+      "timestamp": "2024-01-15T12:30:00Z",
+      "messages": [
+        {
+          "id": "msg_009",
+          "type": "user",
+          "content": "Can you break down costs for a 2-week road trip across California?",
+          "timestamp": "2024-01-15T12:30:00Z"
+        },
+        {
+          "id": "msg_010",
+          "type": "bot",
+          "content": "California road trips are legendary! For 14 days exploring the Golden State, budget around $2,100 for an epic coastal and inland adventure.",
+          "timestamp": "2024-01-15T12:30:04Z",
+          "budgetData": {
+            "totalAmount": 2100,
+            "currency": "USD",
+            "duration": "14 days",
+            "destination": "California Road Trip",
+            "breakdown": [
+              {
+                "category": "CAR RENTAL",
+                "amount": 700,
+                "percentage": 33,
+                "color": "#6366f1",
+                "icon": "car"
+              },
+              {
+                "category": "HOTELS",
+                "amount": 800,
+                "percentage": 38,
+                "color": "#7c3aed",
+                "icon": "hotel"
+              },
+              {
+                "category": "GAS",
+                "amount": 200,
+                "percentage": 10,
+                "color": "#a855f7",
+                "icon": "gas"
+              },
+              {
+                "category": "FOOD",
+                "amount": 300,
+                "percentage": 14,
+                "color": "#c084fc",
+                "icon": "restaurant"
+              },
+              {
+                "category": "ATTRACTIONS",
+                "amount": 100,
+                "percentage": 5,
+                "color": "#e9d5ff",
+                "icon": "park"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "California Dream",
+              "weeklyAmount": 150,
+              "frequency": "WEEKLY",
+              "timeline": "14 weeks",
+              "targetAmount": 2100,
+              "accountType": "Finley Road Trip Fund",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "VIEW ROUTE",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "FUND TRIP",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_006",
+      "timestamp": "2024-01-15T13:00:00Z",
+      "messages": [
+        {
+          "id": "msg_011",
+          "type": "user",
+          "content": "What's the budget for a luxury weekend in Dubai?",
+          "timestamp": "2024-01-15T13:00:00Z"
+        },
+        {
+          "id": "msg_012",
+          "type": "bot",
+          "content": "Dubai knows luxury! For a premium 3-day weekend experience, expect to invest around $2,500 for an unforgettable stay.",
+          "timestamp": "2024-01-15T13:00:03Z",
+          "budgetData": {
+            "totalAmount": 2500,
+            "currency": "USD",
+            "duration": "3 days",
+            "destination": "Dubai",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 900,
+                "percentage": 36,
+                "color": "#6366f1",
+                "icon": "flight_first"
+              },
+              {
+                "category": "LUXURY HOTEL",
+                "amount": 800,
+                "percentage": 32,
+                "color": "#7c3aed",
+                "icon": "hotel_luxury"
+              },
+              {
+                "category": "FINE DINING",
+                "amount": 400,
+                "percentage": 16,
+                "color": "#a855f7",
+                "icon": "restaurant_fine"
+              },
+              {
+                "category": "TRANSPORT",
+                "amount": 200,
+                "percentage": 8,
+                "color": "#c084fc",
+                "icon": "limo"
+              },
+              {
+                "category": "EXPERIENCES",
+                "amount": 200,
+                "percentage": 8,
+                "color": "#e9d5ff",
+                "icon": "yacht"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Dubai Luxury",
+              "weeklyAmount": 250,
+              "frequency": "WEEKLY",
+              "timeline": "10 weeks",
+              "targetAmount": 2500,
+              "accountType": "Finley Premium",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "LUXURY OPTIONS",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "RESERVE FUNDS",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_007",
+      "timestamp": "2024-01-15T13:30:00Z",
+      "messages": [
+        {
+          "id": "msg_013",
+          "type": "user",
+          "content": "I need a budget for a month-long stay in Bali",
+          "timestamp": "2024-01-15T13:30:00Z"
+        },
+        {
+          "id": "msg_014",
+          "type": "bot",
+          "content": "Bali for a month - the digital nomad dream! You can live comfortably for 30 days with a budget of $2,800, including some island hopping.",
+          "timestamp": "2024-01-15T13:30:04Z",
+          "budgetData": {
+            "totalAmount": 2800,
+            "currency": "USD",
+            "duration": "30 days",
+            "destination": "Bali, Indonesia",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 800,
+                "percentage": 29,
+                "color": "#6366f1",
+                "icon": "flight"
+              },
+              {
+                "category": "VILLA RENTAL",
+                "amount": 900,
+                "percentage": 32,
+                "color": "#7c3aed",
+                "icon": "villa"
+              },
+              {
+                "category": "FOOD",
+                "amount": 450,
+                "percentage": 16,
+                "color": "#a855f7",
+                "icon": "restaurant"
+              },
+              {
+                "category": "SCOOTER",
+                "amount": 150,
+                "percentage": 5,
+                "color": "#c084fc",
+                "icon": "scooter"
+              },
+              {
+                "category": "ACTIVITIES",
+                "amount": 300,
+                "percentage": 11,
+                "color": "#e9d5ff",
+                "icon": "surf"
+              },
+              {
+                "category": "CO-WORKING",
+                "amount": 200,
+                "percentage": 7,
+                "color": "#ddd6fe",
+                "icon": "wifi"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Bali Digital Nomad",
+              "weeklyAmount": 200,
+              "frequency": "WEEKLY",
+              "timeline": "14 weeks",
+              "targetAmount": 2800,
+              "accountType": "Finley Nomad",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "EXPLORE BALI",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "BUILD FUND",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_008",
+      "timestamp": "2024-01-15T14:00:00Z",
+      "messages": [
+        {
+          "id": "msg_015",
+          "type": "user",
+          "content": "What about a skiing trip to Switzerland for 5 days?",
+          "timestamp": "2024-01-15T14:00:00Z"
+        },
+        {
+          "id": "msg_016",
+          "type": "bot",
+          "content": "Swiss Alps skiing is world-class! For 5 days on the slopes, plan for approximately $3,200 for a premium alpine experience.",
+          "timestamp": "2024-01-15T14:00:03Z",
+          "budgetData": {
+            "totalAmount": 3200,
+            "currency": "USD",
+            "duration": "5 days",
+            "destination": "Swiss Alps",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 800,
+                "percentage": 25,
+                "color": "#6366f1",
+                "icon": "flight"
+              },
+              {
+                "category": "SKI LODGE",
+                "amount": 1000,
+                "percentage": 31,
+                "color": "#7c3aed",
+                "icon": "lodge"
+              },
+              {
+                "category": "LIFT PASSES",
+                "amount": 600,
+                "percentage": 19,
+                "color": "#a855f7",
+                "icon": "ski_lift"
+              },
+              {
+                "category": "EQUIPMENT",
+                "amount": 300,
+                "percentage": 9,
+                "color": "#c084fc",
+                "icon": "ski"
+              },
+              {
+                "category": "FOOD & DRINKS",
+                "amount": 500,
+                "percentage": 16,
+                "color": "#e9d5ff",
+                "icon": "restaurant"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Swiss Ski Adventure",
+              "weeklyAmount": 200,
+              "frequency": "WEEKLY",
+              "timeline": "16 weeks",
+              "targetAmount": 3200,
+              "accountType": "Finley Winter Sports",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "VIEW RESORTS",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "START SAVING",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_009",
+      "timestamp": "2024-01-15T14:30:00Z",
+      "messages": [
+        {
+          "id": "msg_017",
+          "type": "user",
+          "content": "Planning a safari trip to Kenya for a week",
+          "timestamp": "2024-01-15T14:30:00Z"
+        },
+        {
+          "id": "msg_018",
+          "type": "bot",
+          "content": "A Kenyan safari is a bucket-list adventure! For 7 days including the Masai Mara, budget around $3,500 for an authentic wildlife experience.",
+          "timestamp": "2024-01-15T14:30:04Z",
+          "budgetData": {
+            "totalAmount": 3500,
+            "currency": "USD",
+            "duration": "7 days",
+            "destination": "Kenya Safari",
+            "breakdown": [
+              {
+                "category": "FLIGHTS",
+                "amount": 1200,
+                "percentage": 34,
+                "color": "#6366f1",
+                "icon": "flight"
+              },
+              {
+                "category": "SAFARI LODGE",
+                "amount": 1400,
+                "percentage": 40,
+                "color": "#7c3aed",
+                "icon": "tent"
+              },
+              {
+                "category": "GAME DRIVES",
+                "amount": 500,
+                "percentage": 14,
+                "color": "#a855f7",
+                "icon": "jeep"
+              },
+              {
+                "category": "PARK FEES",
+                "amount": 200,
+                "percentage": 6,
+                "color": "#c084fc",
+                "icon": "park"
+              },
+              {
+                "category": "MEALS & EXTRAS",
+                "amount": 200,
+                "percentage": 6,
+                "color": "#e9d5ff",
+                "icon": "restaurant"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Kenya Safari Dream",
+              "weeklyAmount": 250,
+              "frequency": "WEEKLY",
+              "timeline": "14 weeks",
+              "targetAmount": 3500,
+              "accountType": "Finley Adventure",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "SAFARI DETAILS",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "CREATE FUND",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conv_010",
+      "timestamp": "2024-01-15T15:00:00Z",
+      "messages": [
+        {
+          "id": "msg_019",
+          "type": "user",
+          "content": "How much for a cruise to the Caribbean for 7 days?",
+          "timestamp": "2024-01-15T15:00:00Z"
+        },
+        {
+          "id": "msg_020",
+          "type": "bot",
+          "content": "Caribbean cruising is perfect for island hopping! A 7-day cruise vacation typically costs around $2,200 per person for a balcony cabin experience.",
+          "timestamp": "2024-01-15T15:00:03Z",
+          "budgetData": {
+            "totalAmount": 2200,
+            "currency": "USD",
+            "duration": "7 days",
+            "destination": "Caribbean Cruise",
+            "breakdown": [
+              {
+                "category": "CRUISE FARE",
+                "amount": 1100,
+                "percentage": 50,
+                "color": "#6366f1",
+                "icon": "cruise"
+              },
+              {
+                "category": "FLIGHTS",
+                "amount": 400,
+                "percentage": 18,
+                "color": "#7c3aed",
+                "icon": "flight"
+              },
+              {
+                "category": "EXCURSIONS",
+                "amount": 350,
+                "percentage": 16,
+                "color": "#a855f7",
+                "icon": "island"
+              },
+              {
+                "category": "GRATUITIES",
+                "amount": 150,
+                "percentage": 7,
+                "color": "#c084fc",
+                "icon": "tip"
+              },
+              {
+                "category": "ONBOARD EXTRAS",
+                "amount": 200,
+                "percentage": 9,
+                "color": "#e9d5ff",
+                "icon": "cocktail"
+              }
+            ],
+            "savingsPlan": {
+              "goalName": "Caribbean Cruise",
+              "weeklyAmount": 150,
+              "frequency": "WEEKLY",
+              "timeline": "15 weeks",
+              "targetAmount": 2200,
+              "accountType": "Finley Cruise Fund",
+              "autoTransfer": true
+            },
+            "hasActionButtons": true,
+            "actionButtons": [
+              {
+                "text": "CRUISE LINES",
+                "action": "explore",
+                "style": "outlined"
+              },
+              {
+                "text": "START FUND",
+                "action": "create_savings",
+                "style": "filled"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "quickReplies": [
+    "Show me budget options",
+    "I want to save more",
+    "What about flights only?",
+    "Can you find cheaper hotels?",
+    "Add more activities",
+    "Show me luxury options",
+    "How do I start saving?",
+    "Compare with another destination"
+  ]
+}
